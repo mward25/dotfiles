@@ -1,5 +1,5 @@
 return {
-	"clangd",
+	"clice",
 	"qmlls",
 	-- "harper_ls",
 	"rust_analyzer",
@@ -18,5 +18,8 @@ return {
 	-- "deno",
 	"vtsls",
 	"sqlls",
-	"biome"
+	"ts_ls",
+	--"biome"
+	"eslint",
+	"ruff"
 }

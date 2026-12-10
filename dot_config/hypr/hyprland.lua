@@ -94,7 +94,7 @@ local menu = "rofi -show drun"
 
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 hl.on("hyprland.start", function()
-	hl.exec_cmd('restart-hypr-portal')
+	--hl.exec_cmd('sleep 3 && restart-hypr-portal')
 	--hl.exec_cmd('dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=Hyprland')
 	-- hl.exec_cmd('dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_TYPE')
 	-- hl.exec_cmd('sleep 2 && dbus-update-activation-environment --systemd --all && systemctl --user import-environment QT_QPA_PLATFORMTHEME')
@@ -135,7 +135,7 @@ hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("QT_QPA_PLATFORMTHEME", "hyprqt6engine")
 
 -- SDL Config
-hl.env("SDL_VIDEODRIVER", "wayland")
+hl.env("SDL_VIDEODRIVER", "wayland,x11")
 
 -- GTK Config
 hl.env("GDK_BACKEND", "wayland,x11,*")

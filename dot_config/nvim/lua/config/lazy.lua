@@ -54,7 +54,7 @@ require("lazy").setup({
 		require("config.vim-table-mode"),
 		require("config.markdown-plus"),
 		require("config.snacks"),
-		--require("config.codecompanion"),
+		require("config.codecompanion"),
 		require("config.lazygit"),
 		require("config.nvim-treesitter"),
 		require("config.nvim-ts-autotag"),

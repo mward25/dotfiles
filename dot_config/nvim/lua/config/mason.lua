@@ -1,6 +1,6 @@
 return {
     "mason-org/mason.nvim",
-    opt = {
+    opts = {
         PATH = "append"
     },
     lazy = false

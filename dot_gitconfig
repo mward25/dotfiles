@@ -95,3 +95,6 @@
 	features = catppuccin-macchiato
 	hyprlinks = true
 	side-by-side = true
+[diff]
+	colorMoved = zebra
+	colorMovedWS = allow-indentation-change

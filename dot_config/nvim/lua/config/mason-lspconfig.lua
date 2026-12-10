@@ -1,6 +1,6 @@
 return {
 	"mason-org/mason-lspconfig.nvim",
-	depends = {
+	dependencies = {
 		require("config.mason"),
 		require("config.lspconfig"),
 	},

@@ -8,5 +8,19 @@ return {
 		opts = {
 			log_level = "DEBUG",
 		},
+		interactions = {
+			chat = {
+				adapter = {
+					name = "ollama",
+					model = "beam:cloud",
+				},
+			},
+			inline = {
+				adapter = {
+					name = "ollama",
+					model = "beam:cloud",
+				},
+			},
+		},
 	},
 }
