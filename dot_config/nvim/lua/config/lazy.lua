@@ -63,7 +63,9 @@ require("lazy").setup({
 		require("config.nvim-comment"),
 		require("config.nvim_project_config"),
 		require("config.mason"),
-		require("config.mason-lspconfig")
+		require("config.mason-lspconfig"),
+		require("config.dap"),
+		require("config.mason-nvim-dap"),
 		--require("config.laravel")
 		-- require('config.nvim_doc_view')
 	},
