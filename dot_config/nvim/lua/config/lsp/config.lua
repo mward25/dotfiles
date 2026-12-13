@@ -1,7 +1,11 @@
 return {
 	setup = function()
 		local lsps = require('config.lsp.lsps')
-		-- local coq = require('coq')
+		local blink = require('blink.cmp')
+
+		vim.lsp.config("*", {
+			capabilities = blink.get_lsp_capabilities(),
+		})
 
 		vim.lsp.config("qmlls", { cmd = { "qmlls6" } })
 

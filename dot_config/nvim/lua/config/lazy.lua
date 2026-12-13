@@ -25,7 +25,7 @@ vim.g.maplocalleader = "\\"
 -- Setup lazy.nvim
 require("lazy").setup({
 	spec = {
-		require("config.coq"),
+		require("config.blink"),
 		require("config.lspconfig"),
 		require("config.telescope"),
 
