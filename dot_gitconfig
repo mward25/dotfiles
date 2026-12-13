@@ -98,3 +98,5 @@
 [diff]
 	colorMoved = zebra
 	colorMovedWS = allow-indentation-change
+[git-bug]
+	git-transport = git
